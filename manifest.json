@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Codeforces Dark Mode",
+  "version": "1.0",
+  "description": "Applies a minimalist Dark Mode inspired theme to Codeforces.",
+  "content_scripts": [
+    {
+      "matches": ["*://codeforces.com/*", "*://www.codeforces.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

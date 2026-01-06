@@ -1,0 +1,878 @@
+/*
+ * Codeforces GitHub Dark Theme
+ * Professional, minimalist design inspired by GitHub Dark Dimmed
+ */
+
+:root {
+    /* Core colors - GitHub Dark Dimmed palette */
+    --bg-canvas: #1c2128;
+    --bg-primary: #22272e;
+    --bg-secondary: #2d333b;
+    --bg-tertiary: #373e47;
+    --bg-overlay: #444c56;
+
+    /* Text colors */
+    --text-primary: #adbac7;
+    --text-secondary: #768390;
+    --text-muted: #636e7b;
+
+    /* Border colors */
+    --border-default: #444c56;
+    --border-muted: #373e47;
+
+    /* Accent colors */
+    --accent-blue: #539bf5;
+    --accent-blue-hover: #6cb6ff;
+    --accent-purple: #b083f0;
+    --accent-green: #57ab5a;
+    --accent-red: #e5534b;
+    --accent-orange: #e0823d;
+    --accent-yellow: #c69026;
+
+    /* Special */
+    --code-bg: #2d333b;
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+html {
+    background-color: var(--bg-canvas) !important;
+}
+
+body {
+    background-color: var(--bg-canvas) !important;
+    background-image: none !important;
+    color: var(--text-primary) !important;
+}
+
+/* All page containers */
+#pageContent,
+#body,
+#sidebar,
+.content-with-sidebar,
+.content,
+.contentRow,
+#pageFooter,
+.footer,
+#MathJax_Message {
+    background-color: var(--bg-canvas) !important;
+    color: var(--text-primary) !important;
+}
+
+/* ============================================
+   HEADER & NAVIGATION
+   ============================================ */
+#header {
+    background-color: var(--bg-primary) !important;
+    background-image: none !important;
+    border-bottom: 1px solid var(--border-muted) !important;
+}
+
+/* Logo area */
+.title-photo {
+    background-color: var(--bg-primary) !important;
+}
+
+/* Main menu container */
+.menu-box {
+    background: var(--bg-secondary) !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border-bottom: 1px solid var(--border-muted) !important;
+}
+
+/* Menu lists */
+.main-menu-list,
+.second-level-menu-list {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+/* Menu items */
+.main-menu-list li,
+.second-level-menu-list li {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+/* Menu links - ALL SAME WHITE COLOR */
+.main-menu-list a,
+.second-level-menu-list a {
+    color: #e6edf3 !important;
+    text-decoration: none !important;
+}
+
+/* Menu links - hover */
+.main-menu-list a:hover,
+.second-level-menu-list a:hover {
+    color: #ffffff !important;
+}
+
+/* CURRENT/SELECTED menu item - same white color */
+.main-menu-list .current,
+.second-level-menu-list .current,
+.main-menu-list li.current,
+.second-level-menu-list li.current {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+.main-menu-list .current a,
+.second-level-menu-list .current a,
+.main-menu-list li.current a,
+.second-level-menu-list li.current a {
+    color: #e6edf3 !important;
+    border-bottom: none !important;
+    background-color: transparent !important;
+}
+
+/* KEEP the sliding selector (lava) - style it dark */
+.backLava,
+.lava {
+    background-color: var(--bg-tertiary) !important;
+    background: var(--bg-tertiary) !important;
+    border-radius: 4px !important;
+    opacity: 1 !important;
+}
+
+.top-links {
+    background: transparent !important;
+}
+
+.lang-chooser,
+.lang-chooser a {
+    color: var(--text-secondary) !important;
+}
+
+/* ============================================
+   LINKS
+   ============================================ */
+a {
+    color: var(--accent-blue) !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    color: var(--accent-blue-hover) !important;
+    text-decoration: underline !important;
+}
+
+a:visited {
+    color: var(--accent-purple) !important;
+}
+
+/* ============================================
+   ROUNDBOXES & CONTAINERS
+   ============================================ */
+.roundbox {
+    background: var(--bg-primary) !important;
+    border: 1px solid var(--border-default) !important;
+    box-shadow: none !important;
+}
+
+/* Caption/Title bars - LIGHTER BACKGROUND */
+.roundbox .caption,
+.caption,
+.roundbox .caption.titled,
+.caption.titled,
+.roundbox .titled,
+.titled {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-bottom: 1px solid var(--border-default) !important;
+    font-weight: 500 !important;
+}
+
+.roundbox .rtable,
+.roundbox .ltable,
+.roundbox .bottom-links {
+    background: transparent !important;
+}
+
+.roundbox-lt,
+.roundbox-rt,
+.roundbox-lb,
+.roundbox-rb {
+    background: transparent !important;
+    background-image: none !important;
+}
+
+/* ============================================
+   SIDEBARS
+   ============================================ */
+.personal-sidebar,
+.sidebar,
+#sidebar {
+    background-color: var(--bg-canvas) !important;
+}
+
+.sidebox {
+    background-color: var(--bg-primary) !important;
+    border: 1px solid var(--border-default) !important;
+    box-shadow: none !important;
+}
+
+.sidebox .caption {
+    color: var(--text-primary) !important;
+    background: var(--bg-tertiary) !important;
+    border-bottom: 1px solid var(--border-default) !important;
+}
+
+.roundbox.sidebox {
+    background-color: var(--bg-primary) !important;
+}
+
+.sidebox .notice,
+.pay-attention {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* ============================================
+   TABLES - Clean, readable design
+   ============================================ */
+table,
+.datatable,
+.rtable,
+.problems,
+.standings,
+.contestList {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border: 1px solid var(--border-default) !important;
+}
+
+/* Table cells */
+.datatable td,
+.datatable th,
+td,
+th,
+.rtable td,
+.rtable th,
+.problems td,
+.problems th,
+.standings td,
+.standings th {
+    border: 1px solid var(--border-muted) !important;
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Table headers - LIGHTER, DISTINCT */
+th,
+thead td,
+thead th,
+.datatable th,
+.rtable th,
+.standings th,
+.problems th {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+    border-bottom: 2px solid var(--border-default) !important;
+}
+
+/* Alternate row coloring */
+tbody tr:nth-child(even) td,
+.datatable tbody tr:nth-child(even) td {
+    background-color: var(--bg-secondary) !important;
+}
+
+/* Row hover effect */
+tbody tr:hover td {
+    background-color: var(--bg-overlay) !important;
+}
+
+.dark-row,
+.highlighted-row,
+.active-contest-row {
+    background-color: var(--bg-secondary) !important;
+}
+
+.contestant-cell {
+    background-color: var(--bg-primary) !important;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+#footer,
+.footer,
+#pageFooter {
+    background-color: var(--bg-canvas) !important;
+    background-image: none !important;
+    color: var(--text-muted) !important;
+    border-top: 1px solid var(--border-muted) !important;
+}
+
+/* ============================================
+   PROBLEM STATEMENTS
+   ============================================ */
+.problem-statement {
+    background-color: var(--bg-canvas) !important;
+    color: var(--text-primary) !important;
+}
+
+.problem-statement * {
+    color: inherit !important;
+}
+
+.problem-statement .header .title {
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+}
+
+.problem-statement .property-title {
+    color: var(--text-secondary) !important;
+}
+
+.problem-statement .section-title {
+    color: var(--accent-blue) !important;
+    font-weight: 600 !important;
+}
+
+.problem-statement .input-specification,
+.problem-statement .output-specification,
+.problem-statement .sample-tests,
+.problem-statement .note {
+    background-color: var(--bg-canvas) !important;
+    color: var(--text-primary) !important;
+}
+
+.input,
+.output {
+    background-color: var(--bg-canvas) !important;
+    color: var(--text-primary) !important;
+}
+
+/* MathJax and TeX formulas */
+.MathJax,
+.MathJax_Display,
+.MathJax span,
+.MathJax nobr,
+.MathJax .math,
+.MathJax .mrow,
+.MathJax .mi,
+.MathJax .mn,
+.MathJax .mo,
+.MathJax .mtext,
+.MathJax_SVG,
+.MathJax_SVG span,
+mjx-container,
+mjx-container *,
+.tex-span,
+.tex-font-style-tt,
+.tex-font-style-it,
+.tex-font-style-bf,
+.problem-statement .tex-span,
+.problem-statement .tex-font-style-tt,
+.problem-statement .tex-font-style-it,
+.problem-statement .tex-font-style-bf {
+    color: var(--text-primary) !important;
+}
+
+/* Inline code in problem statements */
+.problem-statement tt,
+.problem-statement code,
+.problem-statement .tex-font-style-tt {
+    color: var(--accent-blue) !important;
+    background-color: var(--bg-secondary) !important;
+}
+
+/* Variables and math notation */
+.problem-statement .tex-span {
+    color: var(--text-primary) !important;
+}
+
+/* Ensure all paragraph and list text is visible */
+.problem-statement p,
+.problem-statement li,
+.problem-statement ul,
+.problem-statement ol,
+.problem-statement div,
+.problem-statement span {
+    color: var(--text-primary) !important;
+}
+
+.ttypography,
+.ttypography p,
+.ttypography ul,
+.ttypography ol,
+.ttypography li,
+.ttypography div {
+    color: var(--text-primary) !important;
+    background: transparent !important;
+}
+
+/* Sample tests */
+.sample-test .input,
+.sample-test .output {
+    background-color: var(--bg-secondary) !important;
+    border: 1px solid var(--border-default) !important;
+}
+
+.sample-test .title {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-bottom: 1px solid var(--border-default) !important;
+}
+
+/* ============================================
+   CODE BLOCKS - GitHub Gist style
+   ============================================ */
+pre,
+.prettyprint,
+code,
+.ttypography pre,
+tt,
+samp,
+kbd,
+.source-code {
+    background-color: var(--code-bg) !important;
+    border: 1px solid var(--border-default) !important;
+    color: var(--text-primary) !important;
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace !important;
+}
+
+.linenums li {
+    background-color: var(--code-bg) !important;
+    color: var(--text-muted) !important;
+    border-color: var(--border-muted) !important;
+}
+
+/* Syntax highlighting */
+.pln {
+    color: #adbac7 !important;
+}
+
+.str {
+    color: #96d0ff !important;
+}
+
+.kwd {
+    color: #f47067 !important;
+}
+
+.com {
+    color: #768390 !important;
+    font-style: italic !important;
+}
+
+.typ {
+    color: #6cb6ff !important;
+}
+
+.lit {
+    color: #96d0ff !important;
+}
+
+.pun {
+    color: #adbac7 !important;
+}
+
+.opn {
+    color: #adbac7 !important;
+}
+
+.clo {
+    color: #adbac7 !important;
+}
+
+.tag {
+    color: #8ddb8c !important;
+}
+
+.atn {
+    color: #6cb6ff !important;
+}
+
+.atv {
+    color: #96d0ff !important;
+}
+
+.dec {
+    color: #6cb6ff !important;
+}
+
+.var {
+    color: #f69d50 !important;
+}
+
+.fun {
+    color: #dcbdfb !important;
+}
+
+/* ============================================
+   FORMS & INPUTS
+   ============================================ */
+input,
+textarea,
+select {
+    background-color: var(--bg-primary) !important;
+    border: 1px solid var(--border-default) !important;
+    color: var(--text-primary) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--accent-blue) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(83, 155, 245, 0.25) !important;
+}
+
+input[type="submit"],
+button,
+.submit,
+input[type="button"] {
+    background-color: var(--bg-tertiary) !important;
+    border: 1px solid var(--border-default) !important;
+    color: var(--text-primary) !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    cursor: pointer !important;
+}
+
+input[type="submit"]:hover,
+button:hover,
+.submit:hover {
+    background-color: var(--bg-overlay) !important;
+    border-color: var(--accent-blue) !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--accent-blue) !important;
+}
+
+/* ============================================
+   VERDICTS
+   ============================================ */
+.verdict-accepted,
+.verdict-ok,
+span.verdict-accepted {
+    color: var(--accent-green) !important;
+    font-weight: bold !important;
+}
+
+.verdict-rejected,
+.verdict-failed,
+.verdict-wrong-answer,
+span.verdict-rejected {
+    color: var(--accent-red) !important;
+    font-weight: bold !important;
+}
+
+.verdict-waiting,
+.verdict-testing {
+    color: var(--text-secondary) !important;
+}
+
+.verdict-partial {
+    color: var(--accent-yellow) !important;
+}
+
+.submissionVerdictWrapper {
+    background-color: transparent !important;
+}
+
+/* ============================================
+   USER RATING COLORS
+   ============================================ */
+.user-gray,
+.user-newbie {
+    color: #768390 !important;
+}
+
+.user-green,
+.user-pupil {
+    color: #57ab5a !important;
+}
+
+.user-cyan,
+.user-specialist {
+    color: #39c5cf !important;
+}
+
+.user-blue,
+.user-expert {
+    color: #539bf5 !important;
+}
+
+.user-violet,
+.user-candidate-master {
+    color: #b083f0 !important;
+}
+
+.user-orange,
+.user-master,
+.user-international-master {
+    color: #e0823d !important;
+}
+
+.user-red,
+.user-grandmaster,
+.user-international-grandmaster {
+    color: #f47067 !important;
+}
+
+.user-legendary,
+.user-legendary-grandmaster {
+    color: #f47067 !important;
+}
+
+.user-admin,
+.user-black {
+    color: var(--text-primary) !important;
+}
+
+.user-legendary-grandmaster::first-letter {
+    color: #1c2128 !important;
+}
+
+/* ============================================
+   COMMENTS & BLOG
+   ============================================ */
+.comment-table,
+.comment,
+.avatar-photo {
+    background: transparent !important;
+}
+
+.comment {
+    border-left: 2px solid var(--border-default) !important;
+}
+
+.topic,
+.topic-title {
+    background: transparent !important;
+    color: var(--text-primary) !important;
+}
+
+.topic .title,
+.blog-entry-title {
+    color: var(--accent-blue) !important;
+}
+
+.info {
+    color: var(--text-secondary) !important;
+    background: transparent !important;
+}
+
+/* ============================================
+   NOTICES & ALERTS
+   ============================================ */
+.notice,
+.info-box,
+.alert {
+    background-color: var(--bg-secondary) !important;
+    border: 1px solid var(--border-default) !important;
+    color: var(--text-primary) !important;
+}
+
+/* ============================================
+   PAGINATION
+   ============================================ */
+.pagination,
+.page-index {
+    background: transparent !important;
+}
+
+.pagination span,
+.page-index a {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-default) !important;
+}
+
+.pagination .current,
+.page-index .current,
+.pagination span.current {
+    background-color: var(--accent-blue) !important;
+    color: var(--bg-canvas) !important;
+    border-color: var(--accent-blue) !important;
+}
+
+/* ============================================
+   MISC
+   ============================================ */
+.second-level-menu,
+.backLava {
+    background: transparent !important;
+    background-image: none !important;
+}
+
+.bottom-links {
+    background-color: var(--bg-canvas) !important;
+}
+
+.tag-box {
+    background-color: var(--bg-secondary) !important;
+    border: 1px solid var(--border-default) !important;
+    color: var(--text-primary) !important;
+}
+
+.spoiler-content {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.diff-add {
+    background-color: rgba(87, 171, 90, 0.15) !important;
+}
+
+.diff-del {
+    background-color: rgba(229, 83, 75, 0.15) !important;
+}
+
+.contest-state-phase {
+    color: var(--text-secondary) !important;
+}
+
+.userbox {
+    background-color: var(--bg-primary) !important;
+    border: 1px solid var(--border-default) !important;
+}
+
+/* ============================================
+   INLINE STYLE OVERRIDES
+   ============================================ */
+[style*="background-color: white"],
+[style*="background-color:#fff"],
+[style*="background-color:#ffffff"],
+[style*="background-color: #fff"],
+[style*="background-color: #ffffff"],
+[style*="background-color: rgb(255, 255, 255)"],
+[style*="background: white"],
+[style*="background:#fff"],
+[style*="background:#ffffff"],
+[style*="background: #fff"],
+[style*="background: #ffffff"],
+[style*="background: rgb(255, 255, 255)"] {
+    background-color: var(--bg-canvas) !important;
+}
+
+[style*="color: black"],
+[style*="color:#000"],
+[style*="color:#000000"],
+[style*="color: #000"],
+[style*="color: #000000"],
+[style*="color: rgb(0, 0, 0)"] {
+    color: var(--text-primary) !important;
+}
+
+.ilt,
+.irt,
+div.ilt,
+div.irt {
+    background-color: var(--bg-canvas) !important;
+    background: var(--bg-canvas) !important;
+}
+
+/* ============================================
+   CODE EDITOR (Ace Editor) - DARK MODE
+   ============================================ */
+.ace_editor,
+.ace_gutter,
+.ace_content,
+.ace_scroller,
+#editor {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+.ace_gutter {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-muted) !important;
+    border-right: 1px solid var(--border-default) !important;
+}
+
+.ace_active-line {
+    background-color: var(--bg-tertiary) !important;
+}
+
+.ace_cursor {
+    color: var(--text-primary) !important;
+}
+
+.ace_selection {
+    background-color: rgba(83, 155, 245, 0.4) !important;
+}
+
+.ace_keyword {
+    color: var(--accent-red) !important;
+}
+
+.ace_string {
+    color: var(--accent-green) !important;
+}
+
+.ace_comment {
+    color: var(--text-muted) !important;
+    font-style: italic !important;
+}
+
+.ace_numeric {
+    color: var(--accent-orange) !important;
+}
+
+.ace_function {
+    color: var(--accent-blue) !important;
+}
+
+.ace_variable {
+    color: var(--text-primary) !important;
+}
+
+.ace_operator {
+    color: var(--accent-blue-hover) !important;
+}
+
+/* Handle the area around the editor */
+#sourceCodeEditorArea,
+.ace-tomorrow-night {
+    background-color: var(--bg-primary) !important;
+    border: 1px solid var(--border-default) !important;
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--border-default);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--text-muted);
+}
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-default) var(--bg-canvas);
+}
+
+/* ============================================
+   SELECTION
+   ============================================ */
+::selection {
+    background-color: rgba(83, 155, 245, 0.4) !important;
+    color: #ffffff !important;
+}
+
+::-moz-selection {
+    background-color: rgba(83, 155, 245, 0.4) !important;
+    color: #ffffff !important;
+}
